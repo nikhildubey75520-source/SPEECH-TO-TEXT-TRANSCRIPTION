@@ -1,0 +1,7 @@
+SpeechRecognition>=3.10.0
+pydub>=0.25.1
+tqdm>=4.66.0
+pocketsphinx>=0.1.15; platform_system=="Windows" or platform_system=="Linux" or platform_system=="Darwin"
+pytest>=8.0.0
+pytest-cov>=5.0.0
+
